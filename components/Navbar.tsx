@@ -1,0 +1,14 @@
+index.html
+index.tsx
+App.tsx
+types.ts
+manifest.json
+metadata.json
+services/db.ts
+services/geminiService.ts
+components/Navbar.tsx
+components/VideoFeed.tsx
+components/VideoCard.tsx
+components/AdminDashboard.tsx
+components/Login.tsx
+components/InstallGuide.tsx
